@@ -28,6 +28,14 @@
     "pi-package"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InertialG/pi-fork-join.git"
+  },
+  "homepage": "https://github.com/InertialG/pi-fork-join#readme",
+  "bugs": {
+    "url": "https://github.com/InertialG/pi-fork-join/issues"
+  },
   "peerDependencies": {
     "@earendil-works/pi-agent-core": ">=0.75.0",
     "@earendil-works/pi-ai": ">=0.75.0",

@@ -16,7 +16,7 @@ snapshot round-trip), while the configuration surface is adapted from the
 ## Install
 
 ```bash
-pi install git:github.com/<you>/pi-fork-join
+pi install git:github.com/InertialG/pi-fork-join
 ```
 
 Or run from source:
@@ -185,5 +185,7 @@ pi SDK; integration against a live model/provider requires running inside pi
 
 ## License
 
-MIT. The four-section report prompt is adapted from
-[`pi-fork`](https://github.com/elpapi42/pi-fork) (MIT).
+MIT. The configuration surface and early design were adapted from
+[`pi-fork`](https://github.com/elpapi42/pi-fork) (MIT); the in-process
+execution engine and shared-prefix context implementation are original to this
+package.
